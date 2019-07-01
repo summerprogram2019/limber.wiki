@@ -4,7 +4,7 @@
 | Emerson | Manager / User Interface |
 | [Rasmus](https://github.com/thePlasm) | Requirements Analyst |
 | [Billy](https://github.com/billyjs) | System Architect / Technical Documentation |
-| Icy | User Documentation |
+| Icy | User Documentation / User Interface |
 | Lucy | Quality Control / Programmer |
 | Michael | Programmer |
 
