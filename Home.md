@@ -3,7 +3,7 @@
 | :--- | :--- |
 | Emerson | Team Leader |
 | Rasmus | Vice Leader |
-| Billy | Tech Lead |
+| [Billy](https://github.com/billyjs) | Tech Lead |
 | Icy | Marketing Director |
 | Lucy | Software Developer |
 | Michael | Software Developer |
