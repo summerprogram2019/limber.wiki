@@ -7,3 +7,8 @@
 | Icy | Marketing Director |
 | Lucy | Software Developer |
 | Michael | Software Developer |
+
+# Meeting Minutes
+
+| Date | Notes |
+| :--- | :---- |
