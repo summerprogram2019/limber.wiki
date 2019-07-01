@@ -2,7 +2,7 @@
 | Name | Role |
 | :--- | :--- |
 | Emerson | Team Leader |
-| Rasmus | Vice Leader |
+| [Rasmus](https://github.com/thePlasm) | Vice Leader |
 | [Billy](https://github.com/billyjs) | Tech Lead |
 | Icy | Marketing Director |
 | Lucy | Software Developer |
