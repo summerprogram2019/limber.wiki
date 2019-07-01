@@ -1,12 +1,12 @@
 # Team
 | Name | Role |
 | :--- | :--- |
-| Emerson | Team Leader |
-| [Rasmus](https://github.com/thePlasm) | Vice Leader |
-| [Billy](https://github.com/billyjs) | Tech Lead |
-| Icy | Marketing Director |
-| Lucy | Software Developer |
-| Michael | Software Developer |
+| Emerson | Manager / User Interface |
+| [Rasmus](https://github.com/thePlasm) | Requirements Analyst |
+| [Billy](https://github.com/billyjs) | System Architect / Technical Documentation |
+| Icy | User Documentation |
+| Lucy | Quality Control / Programmer |
+| Michael | Programmer |
 
 # Meeting Minutes
 
