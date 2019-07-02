@@ -1,4 +1,5 @@
-# Risk assessment
+# Software Requirements Specification
+## Risk assessment
 Risk | Severity | Solution
 -|-|-
 Time Not Enough | High | We must ensure everyone can understand their tasks and finish |
@@ -9,15 +10,30 @@ New Team | Low | Everyone should more communication |
 Language Barrier | Low | Communicating slowly and clearly and can use some translate software |
 Diverse Learning Environment | Low | We can mix up our methods and find the better methods | 
 
+## Introduction
+limber is a event planning and timetabling website for university students to easily find club and social activities to join in the gaps of their timetable. 
+### Goal
+The project will contribute to improving the social lives of university students by encouraging them to participate in clubs and societies. In this digital age and fast paced society, students will often directly leave university after class, whether it's to go to work or go home and play games. This often makes it hard for students to meet new people and find new interests. limber will make it more convenient for students to find activities that fit in with their timetable. This will allow students to socialise and try out new activities in the time that they already spend at university. 
+### Scope
+The project has three main features: the calendar, events and groups. 
+The calendar feature allows users to upload their timetable and keep track of their daily schedule and events that they are attending. It will allow users to see the spaces where they have free time.
 
+The events feature allows users to create and join events. Events will show up when the time slot it's in is clicked on the calendar and there will be a search function for events. There is also a notification function that allows event organisers to notify attendees of any changes to the event. 
 
+The groups feature allows users to create and join custom groups for their interests. When the group creates an event, members can choose to be notified and events from groups that the user has joined will show up higher on the search function.
 
-# 3.1 Actor and Stakeholder Table
+The first iteration's scope will only include creating a website with the features described above. Later iterations will include creating a mobile app for convenience of use as well as additional social features in the app such as discussion boards and messaging features.
+The intended audience of the website is university students. However in the future, the user base could be expanded to include a more diverse range of users.
+### Overview
+limber will allow students to easily find events that they are interested in that they can easily fit into their daily schedule, hence allowing students to improve their social lives and be more involved in the community around them.
+
+## 3.1 Actor and Stakeholder Table
 Name Of Actor | Stakeholder Classification | Description
 -|-|-
 Student | Public Actor | The students can use this to look some activities in their free time and they can know how many people take part this activities, they can comment this activities if they take part this activities 
 Professor | Public Actor | Professors can send messages to students，prevent students from forgetting important information
-
-
+## Use Cases
+### Use Case 1 - Student
+A student will join groups for their classes and add the classes that they attend to their personal calendar. 
 
 
