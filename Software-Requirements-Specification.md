@@ -34,9 +34,14 @@ Student | Public Actor | The students can use this to look some activities in th
 Professor | Public Actor | Professors can send messages to students，prevent students from forgetting important information
 ## Use Cases
 ### Use Case 1 - Student
-A student will join groups for their classes and add the classes that they attend to their personal calendar. 
+A student will join groups for their classes and add the classes that they attend to their personal calendar. Once they have set up their calendar, they can see free spaces on their calendar. Upon clicking a space, they will see the events that are going on during that time that they can choose to join. Once they join events, they will be notified of any changes and information about the event.
+### User Case 2 - Professor/Event Organiser 
+The organiser will set up a group and invite attendees to the group. The organiser can then add events to the group, for example lectures or social events. If there are any changes to the location, time, etc. then the organiser can make changes to the event and it will inform attendees of the change to the event.
 
 ## 4. User Stories
 ### Student
 As a college student, I want to take part in the some activities, but I don't know where have the activities and when have activities and how many people in this activities. So I want an application to know some activities in my free time. and I can join in. 
-
+### Professor
+I am a professor and want to easily communicate with my students. My students often don't attend classes and are bad at checking their emails. I want to have a way of easily notifying them of new contact hours and changes to lectures and tutorials.
+### Club President
+As a president of a new club, students often don't know about the events that I am running. I want to be able to advertise my club's events easier and find students that are interested in the events. I also want to be able to inform club members of changes to events.
