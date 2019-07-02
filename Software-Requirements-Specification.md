@@ -38,6 +38,5 @@ A student will join groups for their classes and add the classes that they atten
 
 ## 4. User Stories
 ### Student
-
-### Professor
+As a college student, I want to take part in the some activities, but I don't know where have the activities and when have activities and how many people in this activities. So I want an application to know some activities in my free time. and I can join in. 
 
