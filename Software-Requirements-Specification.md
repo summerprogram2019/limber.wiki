@@ -11,3 +11,13 @@ Diverse Learning Environment | Low | We can mix up our methods and find the bett
 
 
 
+
+# 3.1 Actor and Stakeholder Table
+Name Of Actor | Stakeholder Classification | Description
+-|-|-
+Student | Public Actor | The students can use this to look some activities in their free time and they can know how many people take part this activities, they can comment this activities if they take part this activities 
+Professor | Public Actor | Professors can send messages to students，prevent students from forgetting important information
+
+
+
+
