@@ -36,4 +36,8 @@ Professor | Public Actor | Professors can send messages to students，prevent st
 ### Use Case 1 - Student
 A student will join groups for their classes and add the classes that they attend to their personal calendar. 
 
+## 4. User Stories
+### Student
+
+### Professor
 
