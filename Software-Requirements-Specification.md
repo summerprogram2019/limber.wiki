@@ -26,7 +26,7 @@ The intended audience of the website is university students. However in the futu
 ###3. Overview
 limber will allow students to easily find events that they are interested in that they can easily fit into their daily schedule, hence allowing students to improve their social lives and be more involved in the community around them.
 
-## 3.1 Actor and Stakeholder Table
+## 3 Actor and Stakeholder Table
 Name Of Actor | Stakeholder Classification | Description
 -|-|-
 Student | Public Actor | The students can use this to look some activities in their free time and they can know how many people take part this activities, they can comment this activities if they take part this activities 
@@ -44,3 +44,7 @@ As a college student, I want to take part in the some activities, but I don't kn
 I am a professor and want to easily communicate with my students. My students often don't attend classes and are bad at checking their emails. I want to have a way of easily notifying them of new contact hours and changes to lectures and tutorials.
 ### 5.3 Club President
 As a president of a new club, students often don't know about the events that I am running. I want to be able to advertise my club's events easier and find students that are interested in the events. I also want to be able to inform club members of changes to events.
+## 6. Other/Non-Functional Requirements
+### 6.1 Environmental Requirements
+![WeChat Image_20190703093840](https://user-images.githubusercontent.com/43053823/60557121-d2cf1800-9d76-11e9-9249-58609f611dad.jpg)
+
