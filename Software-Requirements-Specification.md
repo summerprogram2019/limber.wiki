@@ -23,10 +23,10 @@ The groups feature allows users to create and join custom groups for their inter
 
 The first iteration's scope will only include creating a website with the features described above. Later iterations will include creating a mobile app for convenience of use as well as additional social features in the app such as discussion boards and messaging features.
 The intended audience of the website is university students. However in the future, the user base could be expanded to include a more diverse range of users.
-###3. Overview
+### 2.3 Overview
 limber will allow students to easily find events that they are interested in that they can easily fit into their daily schedule, hence allowing students to improve their social lives and be more involved in the community around them.
 
-## 3 Actor and Stakeholder Table
+## 3. Actor and Stakeholder Table
 Name Of Actor | Stakeholder Classification | Description
 -|-|-
 Student | Public Actor | The students can use this to look some activities in their free time and they can know how many people take part this activities, they can comment this activities if they take part this activities 
