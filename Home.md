@@ -11,5 +11,6 @@
 # Meeting Minutes
 
 | Date | Notes |
+| :--- | :--- |
 | 4th July | L + M = Continue setup -> begin helping B + R on api.|
 || E + I = Continue wireframe and start colour scheme|
