@@ -17,10 +17,8 @@ Lucy & Michael：Analyze user preferences/add or subtract pages \
 Billy & Rasmus：Modify and write web pages
 
 # Task Management
-balabalabala
- 
+
 # Documentation
-balabalabala
 
 # Process & Method & Tools
 
