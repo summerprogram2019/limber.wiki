@@ -24,4 +24,4 @@ Billy & Rasmus：Modify and write web pages
 # Retrospective
 
 # Next Iteration Plannings
-We will show the distance between the activity and you now. And add video on the home page of the event，add a mobile version of this app. Increase the function of friends, and you can recommend favorite activities to friends, let friends and their own to participate in. New chat module for users to connect with each other. And add a new view of the weather near the location of the event.
+We will show the distance between the activity and you now. And add video on the home page of the event，add a mobile version of this app. Increase the function of friends, and you can recommend favorite activities to friends, let friends and their own to participate in. New chat module for users to connect with each other. And add a new view of the weather near the location of the event. Add the function to delete events.
