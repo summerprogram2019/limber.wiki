@@ -12,9 +12,9 @@
 We live on campus in a convenient way. In addition to making it easier for professors to contact and organize students more quickly and simply, we encourage college students to participate in activities, and hope that they can attend more school and community activities when they do not have classes, improve their social skills and meet more new friends. We have completed the web page and put it into trial.
 
 # Team Roles
-E & I：Survey users to experience/improve web content \
-L & M：Analyze user preferences/add or subtract pages \
-B & R：Modify and write web pages
+Emerson & Icy：Survey users to experience/improve web content \
+Lucy & Michael：Analyze user preferences/add or subtract pages \
+Billy & Rasmus：Modify and write web pages
 
 # Task Management
 balabalabala
