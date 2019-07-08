@@ -5,7 +5,6 @@
 * Documentation
 * Retrospective
 * Process & Method & Tools
-* Meeting Summaries
 * Next Iteration Plannings
 
 # Iteration Goals
@@ -23,12 +22,6 @@ Billy & Rasmus：Modify and write web pages
 # Process & Method & Tools
 
 # Retrospective
-
-# Meeting Summaries
-| date | Notes |
-| --- | --- |
-| Meeting 1 (4/7) | IE = Groups UI WireFrame, RBLM = Finish Group API Specs |
-| Meeting 2 (8/7) | IE = Events UI WireFrame, RBLM = Implement Group APIs + Begin Events API Specs |
 
 # Next Iteration Plannings
 We will show the distance between the activity and you now. And add video on the home page of the event，add a mobile version of this app. Increase the function of friends, and you can recommend favorite activities to friends, let friends and their own to participate in. New chat module for users to connect with each other. And add a new view of the weather near the location of the event.
