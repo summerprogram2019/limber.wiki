@@ -1,6 +1,6 @@
 # Client
-For university professors and students \
-* Professors \
+For university professors and students
+* Professors 
 * Students 
 # Team Values
 1、 Teamwork, sharing and sharing of knowledge and experience \
