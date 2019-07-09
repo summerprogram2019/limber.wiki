@@ -16,6 +16,7 @@ Lucy & Michael：Analyze user preferences/add or subtract pages \
 Billy & Rasmus：Modify and write web pages
 
 # Task Management
+![TIM截图20190709111515](https://user-images.githubusercontent.com/40567808/60856794-00b2d180-a23b-11e9-9ae6-783e9f5fb7fe.png)
 
 # Documentation
 
