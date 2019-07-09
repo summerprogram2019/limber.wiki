@@ -9,4 +9,4 @@ To begin, the user signs in using either the in-built sign in page or through in
 * Settings: User settings can be edited
 * Sign out: User is signed out of the app
 # Use case diagram
-![TIM截图20190709101949](https://user-images.githubusercontent.com/40567808/60854571-55524e80-a233-11e9-819c-9c228e39d922.png)
+![TIM截图20190709102323](https://user-images.githubusercontent.com/40567808/60854694-b1b56e00-a233-11e9-8bfd-acc64b2f98e2.png)
