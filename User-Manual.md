@@ -11,7 +11,8 @@ Check your monthly, weekly and daily schedule, make an effective record of your 
 # 3.View activity
 You can clearly see the activities in the school, know what the activities are, click on the activities to check out the details and join
 
-<img width="473" alt="微信图片_20190710110416" src="https://user-images.githubusercontent.com/40567808/60937502-4044f080-a303-11e9-981f-a77a9443b497.png">
+![0da0d10ddb1de6f0bac6a6b0e1b04c9](https://user-images.githubusercontent.com/40567808/60937743-0cb69600-a304-11e9-85fb-803acd61f75a.png)
+
 
 # 4.Search by keyword
 View activities you are interested in by adding labels
