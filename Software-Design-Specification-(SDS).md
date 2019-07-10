@@ -10,6 +10,7 @@ To begin, the user signs in using either the in-built sign in page or through in
 * Sign out: User is signed out of the app
 # Use case diagram
 ![TIM截图20190709102323](https://user-images.githubusercontent.com/40567808/60854694-b1b56e00-a233-11e9-8bfd-acc64b2f98e2.png)
+
 # WireFrames
 
 ![TIM截图20190709105349](https://user-images.githubusercontent.com/40567808/60855984-3609f000-a238-11e9-99a7-68978a90602e.png)
