@@ -12,8 +12,8 @@ We live on campus in a convenient way. In addition to making it easier for profe
 
 # Team Roles
 Emerson & Icy：Survey users to experience/improve web content \
-Lucy & Michael：Analyze user preferences/add or subtract pages \
-Billy & Rasmus：Modify and write web pages
+Lucy & Michael：Help with writing APIs and technical documentation
+Billy & Rasmus：Architecture and writing the website
 
 # Task Management
 ![TIM截图20190709111515](https://user-images.githubusercontent.com/40567808/60856794-00b2d180-a23b-11e9-9ae6-783e9f5fb7fe.png)
@@ -25,4 +25,4 @@ Billy & Rasmus：Modify and write web pages
 # Retrospective
 
 # Next Iteration Plannings
-We will show the distance between the activity and you now. And add video on the home page of the event，add a mobile version of this app. Increase the function of friends, and you can recommend favorite activities to friends, let friends and their own to participate in. New chat module for users to connect with each other. And add a new view of the weather near the location of the event. Add the function to delete events.
+We want to add a function to use location services to display the distance to events. We also want to add a mobile version of this app. Increase the function of friends, and you can recommend favourite activities to friends, let friends and their own to participate in. New chat module for users to connect with each other. And add a new view of the weather near the location of the event.
