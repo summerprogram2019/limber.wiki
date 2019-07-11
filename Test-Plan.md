@@ -2,9 +2,12 @@
 1. add events
 We can add events in the display of a month or a week or a day, respectively.
 * Month
-![TIM截图20190711095940](https://user-images.githubusercontent.com/40567808/61016556-9cbb1500-a3c2-11e9-9c1b-9cc12f9bc553.png)
+![TIM截图20190711104945](https://user-images.githubusercontent.com/40567808/61018483-9e3c0b80-a3c9-11e9-8715-96fb3354ccf9.png)
 * Week
-![TIM截图20190711100109](https://user-images.githubusercontent.com/40567808/61016688-14893f80-a3c3-11e9-99b5-1372a05b5573.png)
+![TIM截图20190711104929](https://user-images.githubusercontent.com/40567808/61018482-9da37500-a3c9-11e9-8c41-de8ea1221088.png)
 * Day
-![TIM截图20190711100402](https://user-images.githubusercontent.com/40567808/61016718-3c78a300-a3c3-11e9-8644-ad84b1943242.png)
+![TIM截图20190711104842](https://user-images.githubusercontent.com/40567808/61018485-9f6d3880-a3c9-11e9-9f89-8dbb130866b1.png)
 
+Test results: the test was successful, and events added to the weekly calendar can also be displayed in the weekly and daily schedules
+
+2. create events
