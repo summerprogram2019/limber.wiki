@@ -10,4 +10,4 @@ We can add events in the display of a month or a week or a day, respectively.
 
 Test results: the test was successful, and events added to the weekly calendar can also be displayed in the weekly and daily schedules
 
-2. create events
+2. create activities
