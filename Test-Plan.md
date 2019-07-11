@@ -13,5 +13,7 @@ Test results: the test was successful, and events added to the weekly calendar c
 2. Create Activities
 
 3. Join Activities
+We can choose which activity we like to click to join, and we can view the number of members of the event
 
 4. Search Activities
+You can search for keywords you need and match them to the activity you search for
