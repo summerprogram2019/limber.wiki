@@ -1,5 +1,5 @@
 # Functional Tests
-1. add events
+1. Add Events
 We can add events in the display of a month or a week or a day, respectively.
 * Month
 ![TIM截图20190711104945](https://user-images.githubusercontent.com/40567808/61018483-9e3c0b80-a3c9-11e9-8715-96fb3354ccf9.png)
@@ -10,4 +10,8 @@ We can add events in the display of a month or a week or a day, respectively.
 
 Test results: the test was successful, and events added to the weekly calendar can also be displayed in the weekly and daily schedules
 
-2. create activities
+2. Create Activities
+
+3. Join Activities
+
+4. Search Activities
