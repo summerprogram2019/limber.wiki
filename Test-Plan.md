@@ -22,6 +22,8 @@ We can choose which activity we like to click to join, and we can view the numbe
 You can join your interesting activities
 
 
+**Test results** : the test was successful and after joining the group, you can also view the members of the same group, and you can view the introduction of the group and the comments of others
+
 **4. Search Activities**
 
 You can search for keywords you need and match them to the activity you search for
