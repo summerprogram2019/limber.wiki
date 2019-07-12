@@ -21,6 +21,7 @@ We can choose which activity we like to click to join, and we can view the numbe
 
 You can join your interesting activities
 
+<img width="943" alt = "1" src="https://user-images.githubusercontent.com/40567808/61097176-cd678100-a48c-11e9-8336-0d0072213b91.png">
 
 **Test results** : the test was successful and after joining the group, you can also view the members of the same group, and you can view the introduction of the group and the comments of others
 
