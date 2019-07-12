@@ -12,13 +12,15 @@ We can add events in the display of a month or a week or a day, respectively.
 **Test results**: the test was successful and events added to the weekly calendar can also be displayed in the weekly and daily schedules
 
 **2. Create Activities**
-
-**3. Join Activities**
-
 We can choose which activity we like to click to join, and we can view the number of members of the event
 <img width="958" alt="微信图片_20190711112233" src="https://user-images.githubusercontent.com/40567808/61019841-30dea980-a3ce-11e9-9f4c-5bd7352d12bd.png">
 
 **Test results**: the test was successful and can be created by adding activity names, activity descriptions, activity tags, and activity pictures
+
+**3. Join Activities**
+
+
+
 
 **4. Search Activities**
 
