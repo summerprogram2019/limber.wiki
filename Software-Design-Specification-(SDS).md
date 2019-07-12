@@ -20,7 +20,4 @@ To begin, the user signs in using either the in-built sign in page or through in
 
 ![TIM截图20190709105454](https://user-images.githubusercontent.com/40567808/60855989-3b673a80-a238-11e9-9a65-75ba0120906c.png)
 
-# Tools
-Trello : Can help us better manage the progress of our project and assign tasks more clearly \
-Github ：Bring together the tasks accomplished by everyone on the team  \
-PGAdmin ：Manage background data 
+
