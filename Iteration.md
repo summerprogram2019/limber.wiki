@@ -26,3 +26,8 @@ Billy & Rasmus：Architecture and writing the website
 
 # Next Iteration Plannings
 We want to add a function to use location services to display the distance to events. We also want to add a mobile version of this app. Increase the function of friends, and you can recommend favourite activities to friends, let friends and their own to participate in. New chat module for users to connect with each other. And add a new view of the weather near the location of the event.
+
+# Tools
+Trello : Can help us better manage the progress of our project and assign tasks more clearly \
+Github ：Bring together the tasks accomplished by everyone on the team  \
+PGAdmin ：Manage background data 
