@@ -27,3 +27,15 @@ To begin, the user signs in using either the in-built sign in page or through in
 ## Software Requirements
 * Internet access to access auth0
 * Server must be run with NodeJS with a PostgreSQL server running
+
+# Behaviour Diagram
+![Limber Components Diagram](https://user-images.githubusercontent.com/6300846/61103260-da439f00-a4a3-11e9-8ab6-f9a4d54a24ca.png)
+
+# Persistence
+limber utilises a PostgreSQL database to persist data. The frontend interfaces with the database through a backend which provides an API with Express running on NodeJS. The backend interfaces with the database through the Sequelize ORM.
+
+# Security
+limber employs multiple methods of ensuring that the limber system is secure and that data is only accessed by authorised parties:
+* limber utilises the Sequelize ORM to interface with the PostgreSQL database. This abstracts raw queries from the backend code, which mitigates common SQL injection attacks.
+* For user authentication, limber uses auth0 as a third-party to provide authentication and authorisation for web apps and web APIs. This integration ensures that limber does not handle sensitive user information and data.
+* limber uses React for the frontend, which provides basic protection against XSS attacks.
