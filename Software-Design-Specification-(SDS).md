@@ -20,4 +20,10 @@ To begin, the user signs in using either the in-built sign in page or through in
 
 ![TIM截图20190709105454](https://user-images.githubusercontent.com/40567808/60855989-3b673a80-a238-11e9-9a65-75ba0120906c.png)
 
-
+# Requirements
+## Hardware Requirements
+* Modern web browser
+* Requires laptop or phone
+## Software Requirements
+* Internet access to access auth0
+* Server must be run with NodeJS with a PostgreSQL server running
