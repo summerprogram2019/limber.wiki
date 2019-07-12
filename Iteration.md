@@ -4,7 +4,7 @@
 * Task Management
 * Documentation
 * Retrospective
-* Process & Method & Tools
+* Tools
 * Next Iteration Plannings
 
 # Iteration Goals
@@ -18,10 +18,7 @@ Billy & Rasmus：Architecture and writing the website
 # Task Management
 ![TIM截图20190709111515](https://user-images.githubusercontent.com/40567808/60856794-00b2d180-a23b-11e9-9ae6-783e9f5fb7fe.png)
 
-# Process & Method & Tools
-
-
-## Tools
+# Tools
 
 Trello : Can help us better manage the progress of our project and assign tasks more clearly \
 Github ：Bring together the tasks accomplished by everyone on the team  \
