@@ -13,12 +13,12 @@ We live on campus in a convenient way. In addition to making it easier for profe
 <h1 id="2">Team Roles</h1>
 Emerson & Icy：Survey users to experience/improve web content
 
-Lucy & Michael：Help with writing APIs and technical documentation
-
+Lucy & Michael：Help with writing APIs and technical documentation \
 Billy & Rasmus：Architecture and writing the website
 
 <h1 id="3">Task Management</h1>
-![图片1](https://user-images.githubusercontent.com/40567808/61098189-b62a9280-a490-11e9-9749-324b156af688.png)
+
+<img width="958" alt="图片1" src="https://user-images.githubusercontent.com/40567808/61098189-b62a9280-a490-11e9-9749-324b156af688.png">
 
 
 <h1 id="4">Tools</h1>
