@@ -18,6 +18,7 @@ We can choose which activity we like to click to join, and we can view the numbe
 **Test results**: the test was successful and can be created by adding activity names, activity descriptions, activity tags, and activity pictures
 
 **3. Join Activities**
+
 You can join your interesting activities
 
 
