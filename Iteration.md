@@ -5,6 +5,7 @@
 * Documentation
 * Retrospective
 * Tools
+* Operation Environment 
 * Next Iteration Plannings
 
 # Iteration Goals
@@ -32,6 +33,8 @@ Each of us is actively involved in the team. Research projects together, Each ot
 We can clearly understand the content of the task. \
 We understand each other and learn from each other.
 
+# Operation Environment
+This website can run on the computer of the mac and windows system
 
 # Next Iteration Plannings
 We want to add a function to use location services to display the distance to events. We also want to add a mobile version of this app. Increase the function of friends, and you can recommend favourite activities to friends, let friends and their own to participate in. New chat module for users to connect with each other. And add a new view of the weather near the location of the event.
