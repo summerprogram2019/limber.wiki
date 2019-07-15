@@ -46,6 +46,16 @@ I am a professor and want to easily communicate with my students. My students of
 As a president of a new club, students often don't know about the events that I am running. I want to be able to advertise my club's events easier and find students that are interested in the events. I also want to be able to inform club members of changes to events.
 ### 5.4 Sponsors Organisations
 I want to target my advertising towards a select type of university students. I also want to create events which these students will be able to attend. And if the students desire, students can subscribe and receive updates on our products and new events.
+
+![image](https://user-images.githubusercontent.com/43053823/61193673-8cbb7200-a6ef-11e9-8789-36195f9d0ed8.png)
+![image](https://user-images.githubusercontent.com/43053823/61193674-8f1dcc00-a6ef-11e9-9828-6bdf5f7d5b84.png)
+![image](https://user-images.githubusercontent.com/43053823/61193675-90e78f80-a6ef-11e9-8462-a667c4e15fce.png)
+![image](https://user-images.githubusercontent.com/43053823/61193679-9513ad00-a6ef-11e9-9f5e-843b0e8ecd51.png)
+![image](https://user-images.githubusercontent.com/43053823/61193681-96dd7080-a6ef-11e9-82bf-104a1455f34f.png)
+![image](https://user-images.githubusercontent.com/43053823/61193684-99d86100-a6ef-11e9-8677-c6a69972dc6a.png)
+![image](https://user-images.githubusercontent.com/43053823/61193685-9ba22480-a6ef-11e9-8c31-761db1072a9b.png)
+![image](https://user-images.githubusercontent.com/43053823/61193688-9f35ab80-a6ef-11e9-80c3-ba2c14c43e82.png)
+
 ## 6. Other/Non-Functional Requirements
 ### 6.1 Environmental Requirements
 ![WeChat Image_20190703093840](https://user-images.githubusercontent.com/43053823/60557121-d2cf1800-9d76-11e9-9249-58609f611dad.jpg)
