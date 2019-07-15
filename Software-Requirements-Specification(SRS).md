@@ -44,6 +44,8 @@ As a college student, I want to take part in the some activities, but I don't kn
 I am a professor and want to easily communicate with my students. My students often don't attend classes and are bad at checking their emails. I want to have a way of easily notifying them of new contact hours and changes to lectures and tutorials.
 ### 5.3 Club President
 As a president of a new club, students often don't know about the events that I am running. I want to be able to advertise my club's events easier and find students that are interested in the events. I also want to be able to inform club members of changes to events.
+### 5.4 Sponsors Organisations
+I want to target my advertising towards a select type of university students. I also want to create events which these students will be able to attend. And if the students desire, students can subscribe and receive updates on our products and new events.
 ## 6. Other/Non-Functional Requirements
 ### 6.1 Environmental Requirements
 ![WeChat Image_20190703093840](https://user-images.githubusercontent.com/43053823/60557121-d2cf1800-9d76-11e9-9249-58609f611dad.jpg)
